@@ -35,7 +35,7 @@ Welcome to Xiaomi MiMo-VL-Miloco — the first open-source multimodal model buil
 ### 🤗 Why you’ll love it:
 - Built on MiMo-VL-7B: a rock-solid vision–language backbone with reliable video understanding and instruction-following.
 - Home-savvy by design: it spots everyday activities (esports, workouts, watching TV, reading, and more) and reads common hand gestures like the V sign, thumbs-up, open palm, OK, and even the shaka hand sign.
-- Base skills intact: with a mix training strategy of SFT and RL, we boost home-scene smarts while keeping the model’s generality and transferability in great shape.
+- Base skills intact: with a mixed training strategy of SFT and RL, we boost home-scene smarts while keeping the model’s generality and transferability in great shape.
 
 ### 🌟 Training recipe:
 
@@ -57,7 +57,7 @@ Building on fine-tuning, this stage introduces GRPO-based reinforcement learning
 
 In short: Xiaomi MiMo-VL-Miloco is your friendly, sharp-eyed model roommate—great at recognizing what’s going on around the house, and still ready for the wider world.
 
-### 😉 Model Recomendation
+### 😉 Model Recommendation
 
 Both versions of the MiMo-VL-Miloco-7B model are now open-sourced:  
 - #### [**MiMo-VL-Miloco-7B**](https://huggingface.co/xiaomi-open-source/Xiaomi-MiMo-VL-Miloco-7B)
@@ -68,7 +68,7 @@ Both versions of the MiMo-VL-Miloco-7B model are now open-sourced:
 
 ## Performance
 
-### Evaluation of Home-Scenario Undersatnding Capabilities (F1-Score)
+### Evaluation of Home-Scenario Understanding Capabilities (F1-Score)
 - MiMo-VL-Miloco-7B achieves leading performance in both gesture recognition and common household scene understanding.
 
 <div align="center">
